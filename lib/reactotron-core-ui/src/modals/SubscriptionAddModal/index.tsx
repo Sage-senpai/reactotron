@@ -78,6 +78,7 @@ const SubscriptionAddModal: FunctionComponent<Props> = ({ isOpen, onClose, onAdd
         <ExampleText>user.firstName</ExampleText>
         <ExampleText>repo</ExampleText>
         <ExampleText>repo.*</ExampleText>
+        <ExampleText>(leave empty to subscribe to the entire state)</ExampleText>
       </InstructionText>
       <PathContainer>
         <PathLabel>PATH</PathLabel>
@@ -87,6 +88,7 @@ const SubscriptionAddModal: FunctionComponent<Props> = ({ isOpen, onClose, onAdd
           value={path}
           onChange={handleChange}
           onKeyPress={handleKeypress}
+          placeholder="e.g. user.firstName, or leave empty for the entire state"
         />
       </PathContainer>
     </Modal>
